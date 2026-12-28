@@ -89,7 +89,6 @@ blueprint:
       selector: {number: {min: 0, max: 600, unit_of_measurement: s}}
 
 mode: restart
-max_exceeded: silent
 
 trigger_variables:
   inib_t: !input inibitore
